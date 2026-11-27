@@ -1,3 +1,4 @@
+
 {
   "compilerOptions": {
     "target": "ES2022",
@@ -38,6 +39,8 @@
   "exclude": [
     "node_modules",
     "design",
-    "dist"
+    "dist",
+    "vite.config.ts",
+    "src/main.tsx"
   ]
 }
