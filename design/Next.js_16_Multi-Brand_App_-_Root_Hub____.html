@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthVentures Telehealth Network | Choose Your Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+            serif: ['Instrument Serif', 'serif'],
+          },
+          colors: {
+            brand: {
+              sea: '#1E489D',
+              europe: '#1D5BD8',
+              slate: '#11172B',
+              muted: '#5B6482',
+              surface: '#FAF8FF',
+              periwinkle: '#E8ECF8'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #E8ECF8;
+      background-image: 
+        radial-gradient(circle at 18% 25%, rgba(198, 214, 255, 0.6) 0%, transparent 40%),
+        radial-gradient(circle at 82% 70%, rgba(210, 222, 255, 0.7) 0%, transparent 45%);
+      min-height: 100vh;
+      font-family: 'Manrope', sans-serif;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 16px 40px -10px rgba(30, 72, 157, 0.08);
+    }
+  </style>
+</head>
+<body class="text-brand-slate antialiased flex flex-col min-h-screen">
+  <!-- Top Global Bar -->
+  <header class="w-full pt-8 pb-4 px-6 max-w-7xl mx-auto flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full bg-brand-slate flex items-center justify-center text-white shadow-sm">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+      </div>
+      <div>
+        <span class="font-bold tracking-tight text-lg text-brand-slate">HealthVentures</span>
+        <span class="block text-[11px] font-medium text-brand-muted tracking-wider uppercase">Operating Network &bull; Next.js 16 App Router</span>
+      </div>
+    </div>
+    <div class="flex items-center gap-2 text-xs font-semibold px-3 py-1.5 rounded-full bg-white/70 border border-white text-brand-muted">
+      <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+      Active Route: <code class="text-brand-slate font-mono font-bold">/</code> (Root Dispatcher)
+    </div>
+  </header>
+
+  <!-- Main Hero & Platform Selector -->
+  <main class="flex-1 flex flex-col justify-center max-w-5xl mx-auto px-6 py-12 w-full">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100/70 border border-blue-200 text-brand-sea text-xs font-semibold mb-5">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg>
+        Multi-Tenant Telehealth Operating Network
+      </div>
+      <h1 class="text-4xl md:text-6xl font-normal text-brand-slate tracking-tight mb-4 font-serif">
+        Medical Documentation, <span class="italic font-normal">By Region.</span>
+      </h1>
+      <p class="text-brand-muted text-base md:text-lg leading-relaxed">
+        Select your operating jurisdiction to access licensed telehealth documentation conforming to sovereign employment, educational, and cross-border healthcare frameworks.
+      </p>
+    </div>
+
+    <!-- Dual Brand Selection Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+      <!-- DrCertificate (Southeast Asia) -->
+      <a href="/dr-certificate" class="group relative rounded-3xl p-8 glass-card hover:bg-white transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl flex flex-col justify-between border border-white">
+        <div>
+          <div class="flex items-center justify-between mb-6">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-blue-50 text-brand-sea border border-blue-100 flex items-center justify-center font-bold text-lg group-hover:scale-105 transition-transform">
+                Dr
+              </div>
+              <div>
+                <h3 class="font-bold text-xl text-brand-slate group-hover:text-brand-sea transition-colors">DrCertificate</h3>
+                <span class="text-xs font-medium text-brand-muted">Southeast Asia Telehealth Division</span>
+              </div>
+            </div>
+            <span class="text-xs font-bold px-3 py-1 rounded-full bg-blue-50 text-brand-sea border border-blue-100">
+              10 Nations
+            </span>
+          </div>
+
+          <p class="text-brand-muted text-sm leading-relaxed mb-6">
+            Tailored clinical review conforming with Singapore Ministry of Manpower (MOM), Philippine corporate standards, and regional ASEAN labor frameworks.
+          </p>
+
+          <div class="space-y-2 mb-6">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-brand-muted">Coverage & Local Pricing</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-md bg-white border border-gray-200 text-xs font-medium text-brand-slate">🇸🇬 Singapore (S$35)</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-gray-200 text-xs font-medium text-brand-slate">🇵🇭 Philippines (₱650)</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-gray-200 text-xs font-medium text-brand-slate">🇲🇾 Malaysia (RM85)</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-gray-200 text-xs font-medium text-brand-slate">🇮🇩 Indonesia (Rp250k)</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-gray-200 text-xs font-medium text-brand-slate">🇹🇭 Thailand (฿850)</span>
+              <span class="px-2 py-0.5 rounded-md bg-gray-100 text-xs font-medium text-brand-muted">+5 more</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-gray-100/80 flex items-center justify-between">
+          <div>
+            <div class="text-[11px] text-brand-muted font-medium">Intake Engine</div>
+            <div class="text-xs font-bold text-brand-slate">Zoho Creator &bull; Stripe Local</div>
+          </div>
+          <div class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-slate text-white text-xs font-semibold group-hover:bg-brand-sea transition-colors shadow-sm">
+            Launch /dr-certificate
+            <svg class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+        </div>
+      </a>
+
+      <!-- GetMedicalCertificate (Europe & UK) -->
+      <a href="/get-medical-certificate" class="group relative rounded-3xl p-8 glass-card hover:bg-white transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl flex flex-col justify-between border border-white">
+        <div>
+          <div class="flex items-center justify-between mb-6">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-indigo-50 text-brand-europe border border-indigo-100 flex items-center justify-center font-bold text-lg group-hover:scale-105 transition-transform">
+                <svg class="w-6 h-6 text-brand-europe" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-bold text-xl text-brand-slate group-hover:text-brand-europe transition-colors">GetMedicalCertificate</h3>
+                <span class="text-xs font-medium text-brand-muted">Europe & UK Sovereign Telehealth</span>
+              </div>
+            </div>
+            <span class="text-xs font-bold px-3 py-1 rounded-full bg-indigo-50 text-brand-europe border border-indigo-100">
+              42 Nations
+            </span>
+          </div>
+
+          <p class="text-brand-muted text-sm leading-relaxed mb-6">
+            Standardized European medical documentation adhering to EU Cross-Border Directive 2011/24/EU and UK GMC Fit Note statutory standards.
+          </p>
+
+          <div class="space-y-2 mb-6">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-brand-muted">EU Coverage & Flat Rate</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-md bg-white border border-gray-200 text-xs font-medium text-brand-slate">🇬🇧 United Kingdom</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-gray-200 text-xs font-medium text-brand-slate">🇩🇪 Germany (Krankmeldung)</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-gray-200 text-xs font-medium text-brand-slate">🇫🇷 France (Arrêt)</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-gray-200 text-xs font-medium text-brand-slate">🇮🇪 Ireland</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-gray-200 text-xs font-bold text-brand-europe">€34.99 Flat Fee</span>
+              <span class="px-2 py-0.5 rounded-md bg-gray-100 text-xs font-medium text-brand-muted">+38 EU states</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-gray-100/80 flex items-center justify-between">
+          <div>
+            <div class="text-[11px] text-brand-muted font-medium">Platform Extras</div>
+            <div class="text-xs font-bold text-brand-slate">19 Clinical Tools &bull; GDPR 15-Day Purge</div>
+          </div>
+          <div class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-slate text-white text-xs font-semibold group-hover:bg-brand-europe transition-colors shadow-sm">
+            Launch /get-medical-certificate
+            <svg class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Quick Architecture Reference Strip -->
+    <div class="mt-12 p-4 rounded-2xl bg-white/60 border border-white text-xs text-brand-muted flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="flex items-center gap-2 font-mono">
+        <span class="font-bold text-brand-slate">App Router Tree:</span>
+        <span>app/page.tsx (Hub)</span> &bull; 
+        <span>app/dr-certificate/page.tsx</span> &bull; 
+        <span>app/get-medical-certificate/page.tsx</span>
+      </div>
+      <div class="text-right">
+        Governed by HealthVenture OÜ (Tallinn, Estonia)
+      </div>
+    </div>
+  </main>
+
+  <footer class="w-full py-6 px-6 text-center text-xs text-brand-muted border-t border-white/60">
+    <p>Non-emergency outpatient telehealth routing engine. For acute distress, call emergency services immediately.</p>
+  </footer>
+</body>
+</html>

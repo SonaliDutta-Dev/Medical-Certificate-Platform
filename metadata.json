@@ -1,0 +1,6 @@
+{
+  "name": "HealthVentures Telehealth Network",
+  "description": "Multi-brand telehealth documentation network operating DrCertificate (Southeast Asia) and GetMedicalCertificate (Europe & UK).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary":"#ffffff","tertiary-fixed":"#dce1ff","error":"#ba1a1a","primary":"#00317e","secondary-fixed-dim":"#b3c5ff","surface-bright":"#faf8ff","tertiary-container":"#1441b7","on-primary-fixed-variant":"#154297","inverse-primary":"#b2c5ff","surface-variant":"#dce1fd","on-background":"#151b2f","secondary":"#0952d0","on-primary":"#ffffff","surface-container-highest":"#dce1fd","surface-container-low":"#f3f3ff","surface-container-lowest":"#ffffff","surface-container":"#ebedff","on-secondary-fixed":"#00184a","surface":"#faf8ff","surface-container-high":"#e3e7ff","on-primary-container":"#a5bcff","on-secondary-fixed-variant":"#003fa5","outline-variant":"#c4c6d3","on-error":"#ffffff","on-tertiary-container":"#abbbff","primary-container":"#1e489d","primary-fixed":"#dae2ff","on-surface-variant":"#434652","on-error-container":"#93000a","background":"#faf8ff","on-primary-fixed":"#001847","on-tertiary-fixed":"#001551","on-tertiary-fixed-variant":"#053ab1","surface-tint":"#345ab0","inverse-on-surface":"#eff0ff","inverse-surface":"#2a3045","primary-fixed-dim":"#b2c5ff","on-secondary":"#ffffff","on-surface":"#151b2f","surface-dim":"#d4d9f5","tertiary-fixed-dim":"#b7c4ff","tertiary":"#002b8e","error-container":"#ffdad6","secondary-fixed":"#dbe1ff","on-secondary-container":"#fefcff","outline":"#747783","secondary-container":"#376dea"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-md":"1rem","margin-mobile":"1.25rem",margin:"3rem",gutter:"1.5rem","space-xs":"0.25rem","space-xl":"2.5rem","space-sm":"0.5rem","space-lg":"1.5rem","gutter-mobile":"1rem"},fontFamily:{"label-md":["Manrope"],"body-md":["Manrope"],"label-lg":["Manrope"],"headline-md":["Instrument Serif"],"headline-sm":["Instrument Serif"],"headline-lg-mobile":["Instrument Serif"],"title-lg":["Manrope"],"label-sm":["Manrope"],"title-sm":["Manrope"],"headline-lg":["Instrument Serif"],"title-md":["Manrope"],"display-lg":["Instrument Serif"],"display-lg-mobile":["Instrument Serif"],"body-sm":["Manrope"],"body-lg":["Manrope"]},fontSize:{"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"body-md":["15px",{lineHeight:"24px",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}],"headline-md":["32px",{lineHeight:"40px",fontWeight:"400"}],"headline-sm":["24px",{lineHeight:"32px",fontWeight:"400"}],"headline-lg-mobile":["30px",{lineHeight:"36px",letterSpacing:"0",fontWeight:"400"}],"title-lg":["20px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"700"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.04em",fontWeight:"700"}],"title-sm":["16px",{lineHeight:"24px",fontWeight:"600"}],"headline-lg":["40px",{lineHeight:"48px",letterSpacing:"-0.015em",fontWeight:"400"}],"title-md":["18px",{lineHeight:"26px",fontWeight:"600"}],"display-lg":["56px",{lineHeight:"64px",letterSpacing:"-0.02em",fontWeight:"400"}],"display-lg-mobile":["38px",{lineHeight:"44px",letterSpacing:"-0.01em",fontWeight:"400"}],"body-sm":["13px",{lineHeight:"20px",fontWeight:"500"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,49,126,0.06)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4"><div class="flex items-center gap-3"><a class="flex items-center gap-2.5" data-path="drcertificate-home" href="#"><div class="w-9 h-9 rounded-xl bg-primary text-on-primary flex items-center justify-center shadow-[0_2px_8px_rgba(0,49,126,0.25)]"><span class="material-symbols-outlined text-[20px]">verified</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-primary tracking-tight leading-none">DrCertificate</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">SEA Telehealth</span></div></a><div class="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span><span>Southeast Asia · 10 Nations</span></div></div><nav class="hidden lg:flex items-center gap-1 xl:gap-2" data-active-classes="bg-primary-container text-on-primary font-bold rounded-lg px-3 py-1.5"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-lg transition-colors" data-path="drcertificate-services" href="#">Services</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-lg transition-colors" data-path="drcertificate-countries" href="#">Countries</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-lg transition-colors" data-path="drcertificate-how-it-works" href="#">How It Works</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-lg transition-colors" data-path="drcertificate-guides-hub" href="#">Guides Hub</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-lg transition-colors" data-path="drcertificate-conditions" href="#">Conditions</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-1.5 rounded-lg transition-colors" data-path="drcertificate-faqs" href="#">FAQs</a></nav><div class="flex items-center gap-3"><a class="hidden sm:inline-flex items-center justify-center font-label-lg text-label-lg bg-primary text-on-primary px-5 py-2.5 rounded-full shadow-[0_4px_14px_rgba(30,72,157,0.25)] hover:bg-primary-container transition-all" href="https://forms.drcertificate.com" rel="noopener" target="_blank">Apply for Certificate</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full relative overflow-hidden bg-surface">
+<!-- Ambient Glow Canvas Layer (Inspiration Aesthetic: soft blurred circular gradients) -->
+<div class="absolute top-12 left-1/2 -translate-x-1/2 w-[780px] h-[480px] bg-primary-container/10 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+<div class="absolute top-[42rem] right-[-10%] w-[520px] h-[520px] bg-secondary/5 rounded-full blur-[160px] pointer-events-none -z-10"></div>
+<div class="absolute top-[110rem] left-[-8%] w-[600px] h-[600px] bg-primary/5 rounded-full blur-[180px] pointer-events-none -z-10"></div>
+<!-- 1. Editorial Hero & Floating Glass Mastercard Section -->
+<section class="w-full pt-10 pb-20 px-6 lg:px-12 max-w-7xl mx-auto flex flex-col items-center text-center">
+<!-- Region Trust Pill -->
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container-high/70 backdrop-blur-md shadow-sm mb-6 transition-transform hover:scale-[1.01]">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified_user</span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Official Southeast Asia Telehealth Assessment</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">10 ASEAN Jurisdictions</span>
+</div>
+<!-- Editorial Headline (Instrument Serif) -->
+<h1 class="font-display-lg text-display-lg text-on-surface max-w-4xl tracking-tight leading-[1.08] mb-6">
+      Medical Certificates, <span class="italic text-primary font-normal">Reviewed by a Doctor.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed mb-10">
+      Apply online for certified clinical documentation conforming to regional ASEAN labor regulations and Singapore MOM protocols. Evaluated by licensed independent practitioners, issued directly to your inbox.
+    </p>
+<!-- CTAs & Micro-Proof -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-md mb-8">
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-[0_8px_20px_rgba(0,49,126,0.22)] hover:bg-primary-container transition-all hover:-translate-y-0.5" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+<span>Apply via Online Form</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg shadow-sm hover:bg-surface-container transition-all" href="#directory">
+<span class="material-symbols-outlined text-[18px] text-secondary">explore</span>
+<span>Explore 10 SEA Nations</span>
+</a>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-6 text-on-surface-variant font-body-sm text-body-sm mb-16">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Honest clinical evaluation</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">payments</span>
+<span>Local currency settlement</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[16px]">schedule</span>
+<span>Licensed doctor triage</span>
+</div>
+</div>
+<!-- Editorial Centerpiece Card (Echoing the provided visual layout with clinical authenticity) -->
+<div class="w-full max-w-5xl rounded-3xl bg-surface-container-lowest/90 backdrop-blur-2xl p-6 lg:p-10 shadow-[0_20px_50px_-10px_rgba(0,49,126,0.08)] relative">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between pb-8 mb-8 border-b border-surface-container-high gap-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-2xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">clinical_notes</span>
+</div>
+<div class="text-left">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Accreditation Protocol</span>
+<h2 class="font-title-lg text-title-lg text-on-surface">Outpatient Telehealth Document Verification</h2>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-surface-container px-3.5 py-1.5 rounded-full">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Triage Desk Active (IST Coverage)</span>
+</div>
+</div>
+<!-- 3 Real Clinical Indicators (No Fake Stats) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+<div class="p-5 rounded-2xl bg-surface-container-low/70 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-bold">Standard Delivery</span>
+<span class="material-symbols-outlined text-primary text-[20px]">mark_email_read</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-on-surface">~30 Mins</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Average doctor assessment turnaround during shift hours</p>
+</div>
+</div>
+<div class="p-5 rounded-2xl bg-surface-container-low/70 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-bold">Compliance Scope</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">policy</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-on-surface">10 Nations</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">ASEAN labor frameworks, MOM Singapore adherence</p>
+</div>
+</div>
+<div class="p-5 rounded-2xl bg-surface-container-low/70 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-bold">Authenticity</span>
+<span class="material-symbols-outlined text-primary text-[20px]">qr_code_scanner</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-on-surface">Cryptographic QR</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Direct employer and airline validation registry</p>
+</div>
+</div>
+</div>
+<!-- Quick Selector Bar Inside Hero -->
+<div class="mt-8 pt-6 border-t border-surface-container-high flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">travel_explore</span>
+<span>Fast lookup: select your jurisdiction to review compliance notes and fixed fees</span>
+</div>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 hover:underline" href="#directory">
+<span>Jump to Regional Directory</span>
+<span class="material-symbols-outlined text-[16px]">south</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 2. Southeast Asia Country & Local Currency Directory (10 Countries) -->
+<section class="w-full py-20 px-6 lg:px-12 max-w-7xl mx-auto" id="directory">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm uppercase tracking-wider mb-3">
+<span>Regional Availability</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">10 Southeast Asian Jurisdictions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mt-2">
+          Transparent, fixed local pricing with documentation formatted for respective national health &amp; labor frameworks.
+        </p>
+</div>
+<!-- Live Search / Filter -->
+<div class="w-full md:w-72">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline-variant text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2.5 bg-surface-container-lowest text-on-surface rounded-xl font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary shadow-sm placeholder:text-outline" id="countrySearch" onkeyup="filterCountries()" placeholder="Search country or currency..." type="text"/>
+</div>
+</div>
+</div>
+<!-- Country Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="countryGrid">
+<!-- Singapore -->
+<div class="country-card p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-keywords="singapore sgd s$35 mom">
+<div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🇸🇬</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Singapore</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Singapore Dollar (SGD)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-title-lg text-title-lg text-primary font-bold">S$35</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Strictly tailored to Singapore Ministry of Manpower (MOM) electronic sick leave acceptance protocols and corporate human resources standards.
+          </p>
+</div>
+<div class="pt-5 mt-5 border-t border-surface-container flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-md">MOM Aligned</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-0.5" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+            Apply (SGD) <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Philippines -->
+<div class="country-card p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-keywords="philippines php ₱650 manila cebu davao bpo fit to work">
+<div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🇵🇭</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Philippines</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Philippine Peso (PHP)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-title-lg text-title-lg text-primary font-bold">₱650</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Optimized for BPO, IT-BPM, corporate enterprise, and university absence protocols across Metro Manila, Cebu, Davao, and nationwide.
+          </p>
+</div>
+<div class="pt-5 mt-5 border-t border-surface-container flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-md">BPO / Enterprise</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-0.5" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+            Apply (PHP) <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Malaysia -->
+<div class="country-card p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-keywords="malaysia myr rm85 kuala lumpur penang">
+<div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🇲🇾</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Malaysia</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Malaysian Ringgit (MYR)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-title-lg text-title-lg text-primary font-bold">RM85</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Standard outpatient clinical absence documentation conforming to Malaysian employment regulation guidelines for private and public sector staff.
+          </p>
+</div>
+<div class="pt-5 mt-5 border-t border-surface-container flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-md">Employment Act Compliant</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-0.5" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+            Apply (MYR) <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Indonesia -->
+<div class="country-card p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-keywords="indonesia idr rp250000 surat sakit jakarta bali">
+<div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🇮🇩</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Indonesia</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Indonesian Rupiah (IDR)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-title-lg text-title-lg text-primary font-bold">Rp250.000</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Surat Sakit &amp; medical leave consultation certificate formatted for workplace and higher-education notification across Indonesia.
+          </p>
+</div>
+<div class="pt-5 mt-5 border-t border-surface-container flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-md">Surat Keterangan Sakit</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-0.5" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+            Apply (IDR) <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Thailand -->
+<div class="country-card p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-keywords="thailand thb ฿850 bangkok phuket chiang mai">
+<div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🇹🇭</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Thailand</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Thai Baht (THB)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-title-lg text-title-lg text-primary font-bold">฿850</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Registered physician assessment documentation for employment sick leave, school absences, and domestic airline unfit-to-travel filing.
+          </p>
+</div>
+<div class="pt-5 mt-5 border-t border-surface-container flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-md">Medical Certificate (ใบรับรองแพทย์)</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-0.5" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+            Apply (THB) <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Vietnam -->
+<div class="country-card p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-keywords="vietnam vnd ₫550000 hanoi ho chi minh city">
+<div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🇻🇳</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Vietnam</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Vietnamese Dong (VND)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-title-lg text-title-lg text-primary font-bold">₫550.000</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Clinical outpatient assessment slip verifying work incapacitation or educational deferrals in Hanoi, Ho Chi Minh City, and regional centers.
+          </p>
+</div>
+<div class="pt-5 mt-5 border-t border-surface-container flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-md">Giấy Khám Sức Khỏe</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-0.5" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+            Apply (VND) <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Cambodia -->
+<div class="country-card p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-keywords="cambodia usd khr phnom penh siem reap">
+<div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🇰🇭</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Cambodia</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">USD / Riel Tier</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-title-lg text-title-lg text-primary font-bold">$25</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Phnom Penh and provincial coverage for international NGO staff, commercial employees, and academic fitness clearance.
+          </p>
+</div>
+<div class="pt-5 mt-5 border-t border-surface-container flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-md">National Coverage</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-0.5" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+            Apply (USD) <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Laos -->
+<div class="country-card p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-keywords="laos lak vientiane">
+<div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🇱🇦</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Laos</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Lao Kip (LAK Eqv.)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-title-lg text-title-lg text-primary font-bold">$22</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Vientiane and national medical certification for telecommuters, hospitality personnel, and inter-regional travelers.
+          </p>
+</div>
+<div class="pt-5 mt-5 border-t border-surface-container flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-md">Standard Review</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-0.5" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+            Apply <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Myanmar -->
+<div class="country-card p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-keywords="myanmar mmk yangon mandalay">
+<div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🇲🇲</span>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Myanmar</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">MMK Equivalent</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-title-lg text-title-lg text-primary font-bold">$20</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Remote triage evaluation and non-emergency certification clearance for cross-border and multinational corporate employees.
+          </p>
+</div>
+<div class="pt-5 mt-5 border-t border-surface-container flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-md">Yangon / Remote</span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-0.5" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+            Apply <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Brunei -->
+<div class="country-card p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between group md:col-span-2 lg:col-span-3" data-keywords="brunei bnd b$40 bandar seri begawan">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="max-w-2xl">
+<div class="flex items-center gap-3 mb-2">
+<span class="text-2xl">🇧🇳</span>
+<h3 class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Brunei Darussalam</h3>
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-0.5 rounded-full text-secondary font-semibold">Brunei Dollar (BND)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Bandar Seri Begawan corporate medical validation and fitness evaluation for technical consultants, energy sector workforce, and education departments.
+            </p>
+</div>
+<div class="flex items-center gap-6">
+<div class="text-left md:text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-bold">Standard Consultation</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">B$40.00</span>
+</div>
+<a class="px-6 py-2.5 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+              Apply (BND)
+            </a>
+</div>
+</div>
+</div>
+</div>
+<!-- Empty search result note -->
+<div class="hidden py-12 text-center text-on-surface-variant font-body-md text-body-md" id="noResults">
+      No specific jurisdiction matched your search. We support all 10 ASEAN economies listed above.
+    </div>
+</section>
+<!-- 3. Four Core Certificate Portfolios (Strict Clinical Scope) -->
+<section class="w-full py-20 bg-surface-container-low px-6 lg:px-12">
+<div class="max-w-7xl mx-auto">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-wider mb-3">
+<span>Clinical Portfolio</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Four Authorized Certificate Categories</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+          Every document is clinically assessed individually against verified medical criteria. No algorithmic generation; each intake is doctor-reviewed.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Card 1: Sick Leave Certificate -->
+<div class="p-8 rounded-3xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[24px]">event_busy</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-3">Sick Leave Certificate (Medical Slip)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              Official absence certification for acute illnesses (gastroenteritis, migraine, viral respiratory tract infections) precluding standard workplace or university attendance.
+            </p>
+<ul class="space-y-2.5 mb-8">
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Recognized by major employers across BPO, logistics, and tech hubs</span>
+</li>
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Standard coverage for 1 to 3 days dependent upon clinical triage severity</span>
+</li>
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Includes direct digital practitioner verification badge and timestamp</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 border-t border-surface-container flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-bold">Category: Absence Triage</span>
+<a class="text-primary font-label-lg text-label-lg font-bold hover:underline flex items-center gap-1" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+              Apply Now <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 2: Medical Fitness Certificate -->
+<div class="p-8 rounded-3xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-2xl bg-secondary/10 text-secondary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[24px]">fitness_center</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-3">Medical Fitness (Fit to Work)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              Evaluated return-to-work or pre-employment clinical clearance affirming patient recovery from recent non-contagious ailments or light duty qualifications.
+            </p>
+<ul class="space-y-2.5 mb-8">
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Post-illness return clearance adhering to company HR risk standards</span>
+</li>
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Documentation of physical readiness for office or academic settings</span>
+</li>
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Optional restrictions notation (e.g. lifting limits, hybrid deferrals)</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 border-t border-surface-container flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-bold">Category: Re-entry Clearance</span>
+<a class="text-primary font-label-lg text-label-lg font-bold hover:underline flex items-center gap-1" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+              Apply Now <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 3: Unfit to Fly / Travel Certificate -->
+<div class="p-8 rounded-3xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-2xl bg-tertiary-container/10 text-tertiary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[24px]">flight_takeoff</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-3">Unfit to Fly / Travel Assessment</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              Medical evaluation certifying acute travel contraindications (severe ear barotrauma, contagious fever, acute gastrointestinal disorders) for airlines &amp; insurers.
+            </p>
+<ul class="space-y-2.5 mb-8">
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Structured for claim filing with regional carriers (SIA, AirAsia, Cebu Pacific)</span>
+</li>
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Explicit non-emergency flight contraindication criteria documentation</span>
+</li>
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Travel insurance policy reimbursement documentation format</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 border-t border-surface-container flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-bold">Category: Aviation &amp; Insurance</span>
+<a class="text-primary font-label-lg text-label-lg font-bold hover:underline flex items-center gap-1" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+              Apply Now <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 4: General Medical Certificate -->
+<div class="p-8 rounded-3xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-2xl bg-primary-container/10 text-primary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[24px]">description</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-3">General Medical Certificate</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              Formal independent clinical verification for academic exams, administrative deadline extensions, judicial summons excuses, or consular visas.
+            </p>
+<ul class="space-y-2.5 mb-8">
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Formalized institution-ready presentation with practitioner register numbers</span>
+</li>
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Customizable justification field reflecting reported medical history</span>
+</li>
+<li class="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0 mt-0.5">check_small</span>
+<span>Secure tamper-evident digital seal and registry lookup hash</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 border-t border-surface-container flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-bold">Category: Institutional Clearance</span>
+<a class="text-primary font-label-lg text-label-lg font-bold hover:underline flex items-center gap-1" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+              Apply Now <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Three-Step Application Protocol (How It Works) -->
+<section class="w-full py-20 px-6 lg:px-12 max-w-7xl mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm uppercase tracking-wider mb-3">
+<span>Transparent Workflow</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">How Your Document Is Issued</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+        Clinical compliance without queues. A 3-step structured telemedicine intake.
+      </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+<!-- Step 1 -->
+<div class="p-8 rounded-3xl bg-surface-container-lowest shadow-sm flex flex-col justify-between relative group hover:shadow-md transition-all">
+<div class="mb-8">
+<div class="w-10 h-10 rounded-xl bg-surface-container text-primary font-bold flex items-center justify-center font-title-md text-title-md mb-6">
+            01
+          </div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-3">Submit Online Questionnaire</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Fill our secure intake powered by Zoho Creator. Provide your non-emergency symptoms, desired absence dates, government ID reference, and regional jurisdiction.
+          </p>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">lock</span>
+<span>256-bit encrypted intake portal</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="p-8 rounded-3xl bg-surface-container-lowest shadow-sm flex flex-col justify-between relative group hover:shadow-md transition-all">
+<div class="mb-8">
+<div class="w-10 h-10 rounded-xl bg-surface-container text-primary font-bold flex items-center justify-center font-title-md text-title-md mb-6">
+            02
+          </div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-3">Independent Doctor Review</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            A registered independent medical doctor assesses your health declaration against clinical guidelines. If details require clarification, they will reach out via WhatsApp or email.
+          </p>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Licensed physician validation</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="p-8 rounded-3xl bg-surface-container-lowest shadow-sm flex flex-col justify-between relative group hover:shadow-md transition-all">
+<div class="mb-8">
+<div class="w-10 h-10 rounded-xl bg-surface-container text-primary font-bold flex items-center justify-center font-title-md text-title-md mb-6">
+            03
+          </div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-3">PDF Dispatched to Email</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Upon medical approval, your cryptographic certified digital PDF with tamper-proof QR code and practitioner registration credentials arrives in your inbox in ~30 minutes.
+          </p>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-600 text-[18px]">check_circle</span>
+<span>Employer verifiable via live portal</span>
+</div>
+</div>
+</div>
+<!-- Application Form Direct Callout -->
+<div class="mt-12 p-8 rounded-3xl bg-surface-container flex flex-col lg:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-lowest text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[26px]">edit_note</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-on-surface">Ready to start your consultation request?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Takes less than 4 minutes to fill. Direct Zoho Creator connection with automated case tracking.</p>
+</div>
+</div>
+<a class="px-8 py-3.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg whitespace-nowrap hover:bg-primary-container transition-all shadow-md" href="https://forms.drcertificate.com" rel="noopener" target="_blank">
+        Start Medical Intake
+      </a>
+</div>
+</section>
+<!-- 5. Editorial Knowledge Base: Guides & Conditions (93-Page Sanity Hub) -->
+<section class="w-full py-20 bg-surface-container-low px-6 lg:px-12">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-wider mb-3">
+<span>Clinical Knowledge Base</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Regional Guides &amp; Compliance Hub</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mt-2">
+            Curated clinical references, labor guidelines, and policy breakdowns across the ASEAN healthcare ecosystem.
+          </p>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-bold">Sanity CMS Index:</span>
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-bold">93 Published Guides</span>
+</div>
+</div>
+<!-- Curated 4 Highlight Articles -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+<!-- Guide 1 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Singapore MOH &amp; MOM</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface mb-2 leading-snug hover:text-primary transition-colors cursor-pointer">
+              Singapore MOM Regulations on Telemedicine Medical Certificates
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-4">
+              Detailed breakdown of Ministry of Manpower circulars regarding valid electronic MCs issued through licensed telehealth providers in Singapore.
+            </p>
+</div>
+<div class="pt-4 border-t border-surface-container flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>6 min read</span>
+<span class="material-symbols-outlined text-[16px] text-primary">arrow_forward</span>
+</div>
+</div>
+<!-- Guide 2 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Philippines BPO</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface mb-2 leading-snug hover:text-primary transition-colors cursor-pointer">
+              Philippines BPO Absence Guidelines &amp; Fit-to-Work Clearance
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-4">
+              Standard operating procedures for IT-BPO shift employees returning to high-density floor environments post-infectious GI or respiratory episodes.
+            </p>
+</div>
+<div class="pt-4 border-t border-surface-container flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>8 min read</span>
+<span class="material-symbols-outlined text-[16px] text-primary">arrow_forward</span>
+</div>
+</div>
+<!-- Guide 3 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Aviation Medicine</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface mb-2 leading-snug hover:text-primary transition-colors cursor-pointer">
+              Understanding Unfit-to-Fly Criteria for Regional Airlines
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-4">
+              IATA and ASEAN airline protocols on cabin altitude risk, recent middle ear barotrauma, infectious staging, and travel insurance claims.
+            </p>
+</div>
+<div class="pt-4 border-t border-surface-container flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>5 min read</span>
+<span class="material-symbols-outlined text-[16px] text-primary">arrow_forward</span>
+</div>
+</div>
+<!-- Guide 4 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Clinical Scope</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-on-surface mb-2 leading-snug hover:text-primary transition-colors cursor-pointer">
+              25 Verifiable Non-Emergency Conditions in Telehealth
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-4">
+              Comprehensive list of appropriate ambulatory diagnoses: acute migraine, mild gastrointestinal upset, pharyngitis, allergic rhinitis, and sprains.
+            </p>
+</div>
+<div class="pt-4 border-t border-surface-container flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>11 min read</span>
+<span class="material-symbols-outlined text-[16px] text-primary">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Hub Directory Navigation Bar -->
+<div class="p-6 rounded-2xl bg-surface-container flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[24px]">hub</span>
+<span class="font-title-sm text-title-sm text-on-surface">Explore the complete 93 clinical conditions and country directories</span>
+</div>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-surface-container-lowest text-primary font-label-md text-label-md font-bold shadow-sm hover:bg-primary hover:text-on-primary transition-all" data-path="drcertificate-guides-hub" href="#">
+<span>Browse All 93 Sanity Guides</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 6. Transparent Operating Policies & FAQ Accordion -->
+<section class="w-full py-20 px-6 lg:px-12 max-w-4xl mx-auto">
+<div class="text-center mb-16">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm uppercase tracking-wider mb-3">
+<span>Honest Governance</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Frequently Asked Questions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+        Unambiguous service policies, review hours, and refund criteria.
+      </p>
+</div>
+<div class="space-y-4">
+<!-- FAQ 1 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm">
+<button class="w-full flex items-center justify-between text-left gap-4" onclick="toggleFaq(this)">
+<span class="font-title-md text-title-md text-on-surface">How does the doctor review process operate?</span>
+<span class="material-symbols-outlined text-outline faq-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-4 text-on-surface-variant font-body-md text-body-md border-t border-surface-container mt-4">
+          Once your Zoho form application is completed, a licensed medical doctor in our accredited network reviews your symptoms, medical declaration, and history. If the assessment confirms an ambulatory illness warranting rest or travel deference, the doctor authorizes and signs your digital certificate. If additional clinical context is necessary, the practitioner may contact you directly for clarification.
+        </div>
+</div>
+<!-- FAQ 2 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm">
+<button class="w-full flex items-center justify-between text-left gap-4" onclick="toggleFaq(this)">
+<span class="font-title-md text-title-md text-on-surface">What happens if my certificate request is declined?</span>
+<span class="material-symbols-outlined text-outline faq-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-4 text-on-surface-variant font-body-md text-body-md border-t border-surface-container mt-4">
+          Clinical evaluations are professional medical determinations and are strictly non-refundable once reviewed by a practitioner, regardless of whether a certificate is granted or denied. Doctors uphold regulatory duty of care. Full refunds are processed exclusively in instances of a verified technical dispatch fault reported within 24 hours of submission where no clinical assessment took place.
+        </div>
+</div>
+<!-- FAQ 3 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm">
+<button class="w-full flex items-center justify-between text-left gap-4" onclick="toggleFaq(this)">
+<span class="font-title-md text-title-md text-on-surface">What are the active doctor triage operating hours?</span>
+<span class="material-symbols-outlined text-outline faq-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-4 text-on-surface-variant font-body-md text-body-md border-t border-surface-container mt-4">
+          Our doctor evaluation desk operates between <strong>9:00 AM – 9:00 PM IST (Monday through Saturday)</strong> and <strong>10:00 AM – 8:00 PM IST (Sunday)</strong>. Submissions made during operational windows are typically evaluated in approximately 30 minutes. Applications submitted outside of shift hours are queued and prioritized by the earliest duty practitioner the following morning.
+        </div>
+</div>
+<!-- FAQ 4 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm">
+<button class="w-full flex items-center justify-between text-left gap-4" onclick="toggleFaq(this)">
+<span class="font-title-md text-title-md text-on-surface">Are these certificates accepted by employers in Singapore and the Philippines?</span>
+<span class="material-symbols-outlined text-outline faq-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-4 text-on-surface-variant font-body-md text-body-md border-t border-surface-container mt-4">
+          Yes. In Singapore, certificates comply with Ministry of Manpower guidelines governing electronic sick leaves from registered telemedicine practitioners. In the Philippines, documents include standard physician medical license accreditation suitable for BPO, multinational corporate human resources, and university academic excuse protocols.
+        </div>
+</div>
+<!-- FAQ 5 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm">
+<button class="w-full flex items-center justify-between text-left gap-4" onclick="toggleFaq(this)">
+<span class="font-title-md text-title-md text-on-surface">How is patient privacy and personal health data protected?</span>
+<span class="material-symbols-outlined text-outline faq-icon transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-content hidden pt-4 text-on-surface-variant font-body-md text-body-md border-t border-surface-container mt-4">
+          All clinical records are collected via encrypted transmission compliant with regional privacy laws. Patient medical questionnaire entries are permanently expunged via an automated 15-day purge protocol following certificate dispatch, retaining solely an encrypted hash and serial verification number in our registry to facilitate employer lookup.
+        </div>
+</div>
+</div>
+</section>
+<!-- 7. High-Contrast Emergency Care Warning Banner -->
+<section class="w-full py-12 px-6 lg:px-12 max-w-7xl mx-auto">
+<div class="p-8 rounded-3xl bg-error-container text-on-error-container shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-2xl bg-error text-on-error flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[26px]">emergency</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg font-bold text-on-error-container mb-1">
+            Emergency Care Notice · Outpatient Triage Only
+          </h3>
+<p class="font-body-md text-body-md max-w-2xl leading-relaxed">
+            DrCertificate does NOT handle emergency medical situations. If you are experiencing acute chest pain, respiratory distress, profuse bleeding, or sudden paralysis, immediately contact your local ASEAN emergency service:
+          </p>
+<div class="flex flex-wrap gap-4 mt-3 font-title-sm text-title-sm font-bold">
+<span class="bg-surface-container-lowest/80 px-3 py-1 rounded-lg">Singapore: 995</span>
+<span class="bg-surface-container-lowest/80 px-3 py-1 rounded-lg">Philippines: 911</span>
+<span class="bg-surface-container-lowest/80 px-3 py-1 rounded-lg">Malaysia: 999</span>
+<span class="bg-surface-container-lowest/80 px-3 py-1 rounded-lg">Indonesia: 112 / 118</span>
+<span class="bg-surface-container-lowest/80 px-3 py-1 rounded-lg">Thailand: 1669</span>
+</div>
+</div>
+</div>
+<div class="w-full md:w-auto text-right flex-shrink-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider block text-on-error-container/80 font-bold mb-1">Non-Emergency Outpatient</span>
+<span class="text-error font-title-md text-title-md font-bold block">Ambulatory Care Only</span>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript for Country Directory Filtering and Accordions -->
+<script>
+    function filterCountries() {
+      const input = document.getElementById('countrySearch');
+      const filter = input.value.toLowerCase().trim();
+      const cards = document.querySelectorAll('.country-card');
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        const keywords = card.getAttribute('data-keywords') || '';
+        if (text.includes(filter) || keywords.includes(filter)) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      const noRes = document.getElementById('noResults');
+      if (visibleCount === 0) {
+        noRes.classList.remove('hidden');
+      } else {
+        noRes.classList.add('hidden');
+      }
+    }
+
+    function toggleFaq(button) {
+      const content = button.nextElementSibling;
+      const icon = button.querySelector('.faq-icon');
+      const isHidden = content.classList.contains('hidden');
+
+      // Close other accordions
+      document.querySelectorAll('.faq-content').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.faq-icon').forEach(ic => ic.style.transform = 'rotate(0deg)');
+
+      if (isHidden) {
+        content.classList.remove('hidden');
+        icon.style.transform = 'rotate(180deg)';
+      } else {
+        content.classList.add('hidden');
+        icon.style.transform = 'rotate(0deg)';
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface pt-16 pb-12 shadow-[0_-1px_12px_rgba(0,49,126,0.03)]"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12"><div class="lg:col-span-2 space-y-4"><div class="flex items-center gap-2"><div class="w-8 h-8 rounded-lg bg-primary text-on-primary flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">verified</span></div><span class="font-title-lg text-title-lg text-primary">DrCertificate</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Authoritative digital medical documentation and certified consultations across 10 Southeast Asian jurisdictions. Verifiable practitioner-backed clinical accreditation.</p><div class="pt-2 text-on-surface-variant font-body-sm text-body-sm space-y-1"><p><strong class="text-on-surface font-title-sm text-title-sm">Operations:</strong> Makati City, Metro Manila, Philippines</p><p><strong class="text-on-surface font-title-sm text-title-sm">Global Entity:</strong> Tallinn, Harju maakond, Estonia</p></div></div><div><h4 class="font-title-sm text-title-sm text-on-surface mb-4">Certificate Types</h4><ul class="space-y-2.5"><li class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">Sick Leave Certificate</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">Medical Fitness Certificate</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">Unfit to Fly Assessment</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">General Medical Certificate</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">Mental Health Triage Certificate</li></ul></div><div><h4 class="font-title-sm text-title-sm text-on-surface mb-4">SEA Jurisdiction (10)</h4><ul class="grid grid-cols-2 gap-x-2 gap-y-2 text-on-surface-variant font-body-sm text-body-sm"><li class="hover:text-on-surface transition-colors cursor-pointer">Singapore</li><li class="hover:text-on-surface transition-colors cursor-pointer">Philippines</li><li class="hover:text-on-surface transition-colors cursor-pointer">Malaysia</li><li class="hover:text-on-surface transition-colors cursor-pointer">Indonesia</li><li class="hover:text-on-surface transition-colors cursor-pointer">Thailand</li><li class="hover:text-on-surface transition-colors cursor-pointer">Vietnam</li><li class="hover:text-on-surface transition-colors cursor-pointer">Cambodia</li><li class="hover:text-on-surface transition-colors cursor-pointer">Laos</li><li class="hover:text-on-surface transition-colors cursor-pointer">Myanmar</li><li class="hover:text-on-surface transition-colors cursor-pointer">Brunei</li></ul></div><div><h4 class="font-title-sm text-title-sm text-on-surface mb-4">Guides &amp; Resources</h4><ul class="space-y-2.5"><li class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">Clinical Guides Hub (93)</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">Sanity Hub Verification</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">Regulatory Compliance FAQ</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">Practitioner Licensing Registry</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">Employer Validation Portal</li></ul></div></div><div class="p-4 rounded-xl bg-surface-container text-on-surface-variant font-body-sm text-body-sm mb-8 flex items-start gap-3"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0 mt-0.5">info</span><p><strong class="text-on-surface font-title-sm text-title-sm">Emergency Care Notice:</strong> DrCertificate is an outpatient telehealth accreditation platform and does not provide emergency medical intervention. If you are experiencing acute chest pain, respiratory arrest, severe trauma, or life-threatening symptoms, immediately dial your local national emergency services.</p></div><div class="flex flex-col md:flex-row items-center justify-between gap-4 pt-6 text-on-surface-variant font-body-sm text-body-sm"><div class="flex flex-wrap items-center gap-6"><a class="hover:text-on-surface transition-colors" href="#">Terms (Indian Jurisdiction)</a><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" href="#">24h Technical Fault Refund Policy</a><a class="hover:text-on-surface transition-colors" href="#">Verification Protocol</a></div><p>© 2025 DrCertificate Telehealth Operations. All clinical rights reserved.</p></div></div></footer></body></html>
